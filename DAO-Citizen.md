@@ -1,0 +1,4 @@
+Hackathons & Events - I'm interested in Gitcoin's virtual events, competitions, incubators, etc., and want to stay tuned on updates, and engage with sponsors & other creators. 
+I have created a Gitcoin Grant and to want to be part of the discussion on grants, quadratic funding and the support of public goods. I’m a non-English speaking Gitcoin friend and would love to talk Gitcoin in my own language. 
+
+Please note that the "Townsquare" channels are NOT monitored by our support team, we do not respond to support requests here. If you have support questions, please helping us deliver a smooth support experience for everyone.
